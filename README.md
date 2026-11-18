@@ -94,4 +94,4 @@ login and signup.
 | POST | `/api/payments/verify` | passenger | `{bookingId, razorpay_*}` → marks the booking paid |
 
 ## Author
-**Rohan Deshmukh**
+**Vivek Chavan**
